@@ -6,6 +6,12 @@ A responsive, static concept website for Saani Bank. It is built with plain HTML
 
 Open `index.html` in a browser, or serve this directory with any static web server.
 
+## Interactive features
+
+- The savings planner estimates months to a target without including interest, fees, or taxes; it is not financial advice.
+- The contact form opens the visitor's email application and does not submit or store form details on this site.
+- Replace `hello@saanibank.example` in `script.js` with an official contact address before launch.
+
 ## Publish updates
 
 On EC2, pull the latest files and copy the site (including the locally stored hero photo) to the Nginx document root:
