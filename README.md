@@ -8,20 +8,15 @@ Open `index.html` in a browser, or serve this directory with any static web serv
 
 ## Publish updates
 
-After cloning the repository on EC2, pull updates with:
+On EC2, pull the latest files and copy the site (including the locally stored hero photo) to the Nginx document root:
 
 ```bash
+cd ~/saani-bank-site
 git pull origin main
+sudo cp -r index.html styles.css script.js assets /var/www/html/
 ```
 
-For Nginx, point the site root at the directory containing `index.html`, then reload Nginx after updating files:
-
-```bash
-sudo nginx -t
-sudo systemctl reload nginx
-```
-
-Use your deployment's normal document root and ownership settings when configuring Nginx.
+Adjust `/var/www/html/` if your Nginx document root is different. Static file updates do not require an Nginx reload.
 
 ## Before using this as a real bank website
 

@@ -60,7 +60,7 @@ button { font: inherit; }
 .menu-toggle { display: none; }
 
 .hero { position: relative; isolation: isolate; min-height: 610px; display: grid; align-items: center; overflow: hidden; padding: 70px max(48px, calc((100% - 1180px) / 2)); background: #19372f; }
-.hero::before { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(17, 36, 30, .94) 0%, rgba(17, 36, 30, .78) 43%, rgba(17, 36, 30, .28) 100%), url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=85") center 48% / cover no-repeat; content: ""; }
+.hero::before { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(17, 36, 30, .94) 0%, rgba(17, 36, 30, .78) 43%, rgba(17, 36, 30, .28) 100%), url("assets/skyscrapers.jpg") center 48% / cover no-repeat; content: ""; }
 .hero-copy { max-width: 650px; padding: 25px 0 0 10px; color: #f5f4ef; }
 .eyebrow, .section-label, .card-kicker, .footer-copy {
   font-size: 10px;
