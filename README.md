@@ -11,6 +11,9 @@ Open `index.html` in a browser, or serve this directory with any static web serv
 - The savings planner estimates months to a target without including interest, fees, or taxes; it is not financial advice.
 - The contact form opens the visitor's email application and does not submit or store form details on this site.
 - Replace `hello@saanibank.example` in `script.js` with an official contact address before launch.
+- The credit-card section is a concept only; it is not a real offer or application. APR, fees, rewards, and eligibility are intentionally not invented.
+- Customer story cards are clearly labelled placeholders. Replace them only with genuine quotes approved by the customers.
+- The credit-card section and customer-story quotes are visibly labelled draft placeholders. Do not publish a real offer or testimonials until approved terms and customer permissions are available.
 
 ## Publish updates
 

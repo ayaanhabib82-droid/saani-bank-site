@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#081322">
+    <meta name="theme-color" content="#ffffff">
     <meta name="description" content="Saani Bank — a thoughtful approach to everyday banking.">
     <title>Saani Bank — Banking, in your corner</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +16,12 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="brand" href="#" aria-label="Saani Bank home">
-        <span class="brand-mark" aria-hidden="true">s</span>
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="brand-symbol" viewBox="0 0 36 36" focusable="false">
+            <path d="M7 25.5h22M10 22V15m8 7V9m8 13v-4" />
+            <path d="m8 12 10-5 10 5" />
+          </svg>
+        </span>
         <span>saani<span class="brand-light">bank</span></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
@@ -26,7 +31,9 @@
       <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
         <a href="#about">Our approach</a>
         <a href="#services">Banking</a>
+        <a href="#card-offer">Credit card</a>
         <a href="#savings-tool">Savings tool</a>
+        <a href="#stories">Stories</a>
         <a href="#care">Your peace of mind</a>
         <a class="nav-cta" href="#get-started">Let’s talk <span aria-hidden="true">↗</span></a>
       </nav>
@@ -114,11 +121,74 @@
         </div>
       </section>
 
+      <section class="offer-section" id="card-offer">
+        <div class="page-width">
+          <div class="offer-panel">
+            <div class="offer-copy">
+              <div class="section-label"><span>03</span> A CARD CONCEPT</div>
+              <h2>Everyday credit,<br><span>thoughtfully considered.</span></h2>
+              <p>Meet the Saani Everyday Card concept: a simple card experience designed around clarity and control.</p>
+              <ul class="offer-points">
+                <li><span aria-hidden="true">＋</span> Rewards programme: details to be confirmed</li>
+                <li><span aria-hidden="true">＋</span> Annual fee: pending approved product terms</li>
+                <li><span aria-hidden="true">＋</span> Interest rate and eligibility: disclose before launch</li>
+              </ul>
+              <a class="button button-dark" href="#get-started">Ask about this concept <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="offer-visual" aria-label="Illustration of the Saani Everyday Card concept">
+              <div class="offer-glow"></div>
+              <div class="offer-card">
+                <div class="offer-card-top">
+                  <span class="offer-card-brand"><span class="offer-card-logo" aria-hidden="true">S</span> SAANI</span>
+                  <span class="offer-chip" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                </div>
+                <span class="offer-card-name">EVERYDAY<br><strong>CARD</strong></span>
+                <span class="offer-card-bottom">A CONCEPT — NOT AVAILABLE</span>
+              </div>
+              <span class="offer-badge">DRAFT<br>OFFER</span>
+            </div>
+            <p class="offer-disclaimer">Concept only—not a real credit offer or application. No APR, fees, rewards, eligibility, or approval terms are being advertised. Final product terms require approval and legal review.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="stories-section" id="stories">
+        <div class="page-width">
+          <div class="section-heading">
+            <div>
+              <div class="section-label"><span>04</span> CUSTOMER STORIES</div>
+              <h2>Real voices,<br><span>when they’re ready.</span></h2>
+            </div>
+            <p>We want to share genuine experiences—with permission, and in customers’ own words.</p>
+          </div>
+          <div class="story-grid">
+            <article class="story-card">
+              <span class="story-quote-mark" aria-hidden="true">“</span>
+              <p class="story-placeholder">Approved customer quote goes here.</p>
+              <div class="story-attribution">Customer name <span>Use only with permission</span></div>
+              <span class="draft-tag">TESTIMONIAL PLACEHOLDER</span>
+            </article>
+            <article class="story-card">
+              <span class="story-quote-mark" aria-hidden="true">“</span>
+              <p class="story-placeholder">Approved customer quote goes here.</p>
+              <div class="story-attribution">Customer name <span>Use only with permission</span></div>
+              <span class="draft-tag">TESTIMONIAL PLACEHOLDER</span>
+            </article>
+            <article class="story-card">
+              <span class="story-quote-mark" aria-hidden="true">“</span>
+              <p class="story-placeholder">Approved customer quote goes here.</p>
+              <div class="story-attribution">Customer name <span>Use only with permission</span></div>
+              <span class="draft-tag">TESTIMONIAL PLACEHOLDER</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="calculator-section" id="savings-tool">
         <div class="page-width">
           <div class="section-heading">
             <div>
-              <div class="section-label"><span>03</span> A SIMPLE SAVINGS PLAN</div>
+              <div class="section-label"><span>05</span> A SIMPLE SAVINGS PLAN</div>
               <h2>Small steps add<br><span>up to something.</span></h2>
             </div>
             <p>Estimate how long a savings goal could take using your own numbers. Use the same currency for each amount.</p>
@@ -155,7 +225,7 @@
           <div class="care-orbit"></div>
         </div>
         <div class="care-copy">
-          <div class="section-label"><span>04</span> YOUR PEACE OF MIND</div>
+          <div class="section-label"><span>06</span> YOUR PEACE OF MIND</div>
           <h2>Feel good about<br>the <span>fine print.</span></h2>
           <p>Financial decisions should feel clear, not complicated. We’re committed to making the details easier to understand, so you can choose what feels right for you.</p>
           <a class="text-link" href="#get-started">Ask us anything <span aria-hidden="true">↗</span></a>
@@ -193,7 +263,12 @@
 
     <footer class="site-footer page-width">
       <a class="brand footer-brand" href="#" aria-label="Saani Bank home">
-        <span class="brand-mark" aria-hidden="true">s</span>
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="brand-symbol" viewBox="0 0 36 36" focusable="false">
+            <path d="M7 25.5h22M10 22V15m8 7V9m8 13v-4" />
+            <path d="m8 12 10-5 10 5" />
+          </svg>
+        </span>
         <span>saani<span class="brand-light">bank</span></span>
       </a>
       <p>Thoughtful banking for the everyday.</p>
